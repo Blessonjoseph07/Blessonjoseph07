@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 192" role="img" aria-labelledby="title">
+  <title id="title">Wi-Fi signal traces bending across a dark green grid</title>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#a6cf91" stroke-opacity=".13"/>
+    </pattern>
+    <linearGradient id="trace">
+      <stop stop-color="#537c67"/>
+      <stop offset=".66" stop-color="#d1fa83"/>
+      <stop offset="1" stop-color="#537c67"/>
+    </linearGradient>
+    <clipPath id="frame"><rect x="1" y="1" width="958" height="190" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="#101911" d="M0 0h960v192H0z"/>
+    <path fill="url(#grid)" d="M0 0h960v192H0z"/>
+    <g fill="none" stroke="url(#trace)" stroke-width="1.6" stroke-linecap="round">
+      <path opacity=".44" d="M28 39C140 46 211 32 302 38S451 53 517 38s62-25 113-19 92 32 143 27 110-15 159-9"/>
+      <path opacity=".58" d="M28 60C143 69 213 51 305 59s154 21 216 0 61-38 109-27 99 45 148 38 105-18 154-11"/>
+      <path opacity=".78" d="M28 82C138 89 217 73 308 81s153 21 219-2 60-49 104-34 95 56 151 47 103-16 150-11"/>
+      <path stroke-width="2.4" d="M28 105C139 114 218 95 309 104s149 19 220-3 58-65 104-44 95 65 151 55 102-12 148-8"/>
+      <path opacity=".78" d="M28 127C142 134 216 118 305 126s155 20 219 0 65-53 109-36 92 55 149 45 105-14 150-9"/>
+      <path opacity=".58" d="M28 149C138 158 213 139 305 148s156 15 220-2 65-37 108-25 96 42 151 33 101-9 148-6"/>
+      <path opacity=".44" d="M28 170C143 177 214 162 306 170s155 9 219-2 64-26 108-18 95 28 150 24 104-9 149-5"/>
+    </g>
+  </g>
+  <rect x="1" y="1" width="958" height="190" rx="14" fill="none" stroke="#415940"/>
+</svg>

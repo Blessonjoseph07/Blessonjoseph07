@@ -1,69 +1,19 @@
+# Field Notes from Blesson
 
- <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=6f42c1&text=Blesson%20Joseph%20Byju&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20•%20IoT%20•%20Full%20Stack%20Developer&descAlignY=58"/>
-</p>
+![Signal traces bending across a dark green grid](./signal-banner.svg)
 
-<p align="center">
- <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=3200&pause=1200&color=4ADE80&center=true&vCenter=true&width=850&lines=while(alive)%7B;++++Learn();++++Build();++++Improve();++++Repeat();%7D" />
-</p>
+I'm Blesson Joseph Byju, an MCA student in Kerala working on Wi-Fi sensing, applied machine learning, and web apps.
 
-<h3 align="center">
-🌌 Turning ideas into intelligent solutions.
-</h3>
+### What can Wi-Fi tell us about a room?
 
+[Wi-Fi Sense](https://github.com/Blessonjoseph07/WIFISENSE) uses changes in Wi-Fi channel measurements to sense indoor presence and activity. A React dashboard displays what the system detects.
 
-<p align="center">
-  <a href="https://github.com/Blessonjoseph07">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
+### Why did the model predict that?
 
-  <a href="https://www.linkedin.com/in/blesson-joseph-byju07">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
+[LoanLens](https://github.com/Blessonjoseph07/loanlens) uses SHAP to show what influenced a loan approval prediction. A local language model explains the result in plain language and cites public credit guidance.
 
+### Can a learning plan show what to tackle next?
 
+[SkillTree](https://github.com/Blessonjoseph07/skilltree-docker) maps what I'm learning as a radial tree. Each node shows my progress and whether a skill is locked, in progress, or mastered.
 
-
-## 🌌 About Me
-```yaml
-Name: Blesson Joseph Byju
-
-Location: Kerala, India 🇮🇳
-
-Interests:
-  - Artificial Intelligence
-  - Full Stack Development
-  - Internet of Things (IoT)
-  - Machine Learning
-
-Currently Learning:
-  - Machine Learning
-  - Cloud Computing
-  - System Design
-
-Career Goal:
-  Software Engineer focused on building scalable and impactful solutions.
-
-```
-## 🛠️ Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,c,js,html,css,react,django,mysql,git,github,vscode,linux,tensorflow,opencv,arduino&perline=8" />
-</p>
-
-## 🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Blessonjoseph07/Blessonjoseph07/output/github-contribution-grid-snake.svg" alt="Contribution Snake">
-</p>
-
-## 📈 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Blessonjoseph07&theme=tokyo-night&hide_border=true&bg_color=0D1117"/>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Blessonjoseph07&label=Profile%20Views&color=8A2BE2&style=for-the-badge" />
-</p>
+[Portfolio](https://blessonjoseph07.github.io/) · [LinkedIn](https://www.linkedin.com/in/blesson-joseph-byju07/)
